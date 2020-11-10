@@ -1,8 +1,13 @@
-1. Update 추가
-2. Renderer 개선
+UML
+=============
 
 ![7주차](https://user-images.githubusercontent.com/52391149/96373334-d0c8dc80-11a6-11eb-999f-83bd316c6f0f.jpg)
 
+
+변경사항 및 설명
+====================
+1. Update 추가
+2. Renderer 개선
 
 - NonRenderableObject로직을 처리하기 위해 프레임별 코드 처리를 하는 코드를 통해 Update를 생성
 
