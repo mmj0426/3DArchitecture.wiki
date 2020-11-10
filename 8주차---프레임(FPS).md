@@ -1,4 +1,5 @@
-<<main.cpp>>
+main.cpp
+==============
 
 ![화면 캡처 2020-11-01 131251](https://user-images.githubusercontent.com/52391149/97794978-fe506400-1c43-11eb-8e0d-b6f094057f69.png)
 
