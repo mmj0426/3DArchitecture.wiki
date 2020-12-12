@@ -9,7 +9,10 @@ UML : SceneGraph + Composite Pattern
 
 Composite Pattern
 =======================
-- 단일 객체와 복합 객체(객체들의 집합)를 동일하게 사용하고자 할 떄 사용
-- 구조적으로 Scene Graph를 표현하면 Composite Pattern과 비슷해진다.
+
 
 ![Untitled](https://user-images.githubusercontent.com/52391149/101970988-3dc19580-3c71-11eb-9d28-2e21b874c426.png)
+
+
+- 단일 객체와 복합 객체(객체들의 집합)를 동일하게 사용하고자 할 떄 사용
+- 구조적으로 Scene Graph를 표현하면 Composite Pattern과 비슷해진다.
