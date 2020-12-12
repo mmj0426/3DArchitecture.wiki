@@ -25,4 +25,4 @@
 [Template 적용](https://github.com/mmj0426/3DArchitecture/wiki/9%EC%A3%BC%EC%B0%A8---template-%EC%A0%81%EC%9A%A9)
 
 - 12주차
-[Scene Graph : Composite Pattern)
+[Scene Graph : Composite Pattern](https://github.com/mmj0426/3DArchitecture/wiki/12%EC%A3%BC%EC%B0%A8---SceneGraph-(Composite-Pattern))
